@@ -1,0 +1,12 @@
+{
+  "sdkMajor": 0,
+  "sdkVersion": "0.6.157",
+  "artifactFormatVersion": 1,
+  "pluginId": "provider-acp",
+  "pluginVersion": "0.1.0",
+  "builtWith": {
+    "bbVersion": "0.50.1",
+    "pluginSdkVersion": "0.6.157"
+  },
+  "artifactDigest": "1b0a60fea486d52d57aac58a3fe72ca0b275ccb03cd67a8e7b3bd3c25c7e0198"
+}
