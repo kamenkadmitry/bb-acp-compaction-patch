@@ -28,6 +28,11 @@ After any bb update: check whether upstream merged PR #8261 (then uninstall the
 patch and delete this repo). Otherwise wait for this repo to publish artifacts
 rebuilt for the new bb version, then `git pull && ./install.sh`.
 
+## Watchdog
+
+See [WATCHDOG.md](WATCHDOG.md): a scheduled script that re-applies or
+rebuilds the patch automatically after bb updates and reports to a bb thread.
+
 ## Uninstall
 
 ```bash
